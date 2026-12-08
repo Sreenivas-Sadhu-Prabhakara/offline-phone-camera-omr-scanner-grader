@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; form-action 'self'">
+<title>Offline phone-camera OMR scanner and grader · Open MSME</title>
+<meta name="description" content="Free offline Android and iOS app for coaching centres, review centres and schools: print a bubble sheet, photograph each filled sheet with the phone camera, and get marks, a rank list and per-question and per-topic analysis on the spot. Nothing leaves the phone.">
+<meta name="color-scheme" content="light dark">
+<meta property="og:title" content="Offline phone-camera OMR scanner and grader">
+<meta property="og:description" content="Photograph a filled bubble sheet, check what was read, and the rank list, question analysis and topic analysis update at once. No scanner, no per-sheet fee, no internet.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/accent.css">
+<script src="assets/theme-init.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="./">
+      <span class="dot"></span>
+      <b>Open MSME</b>
+      <span class="tag">OMR scanner &amp; grader</span>
+    </a>
+    <span class="sp"></span>
+    <a class="home" href="https://sreenivas-sadhu-prabhakara.github.io/openmsme/">All tools</a>
+    <button class="themer" data-themer type="button">Theme</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="eyebrow">Education &amp; coaching · India + Philippines</div>
+      <h1>Offline phone-camera OMR scanner and grader</h1>
+      <p class="lede">The weekly test was on Saturday. With this app the marks are ready before the students leave the room: photograph each filled bubble sheet with an ordinary phone, check what was read, and the rank list, the question-by-question analysis and the topic-by-topic analysis are there &mdash; without a dedicated scanner, a per-sheet service or an internet connection.</p>
+      <div class="who">
+        <span class="pill">Coaching centres, review centres and schools running bubble-sheet tests</span>
+        <span class="pill reg">Fully offline</span>
+        <span class="pill reg">No account</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section class="card">
+      <div class="prose">
+        <h2>What it does</h2>
+        <p>It reads the answer sheets it prints. Each sheet has four solid black squares in its corners, a six-digit roll-number grid, and 20, 50 or 100 questions with options A&ndash;D (or 50 questions with A&ndash;E). The app finds the four squares in the photo, works out exactly how the paper is tilted and keystoned, and measures every bubble against the paper right around it &mdash; so a shadow across half the sheet, a sideways photo or an upside-down sheet still reads correctly.</p>
+        <p>It never saves a reading on its own. You see the roll number and every answer, with anything doubtful highlighted &mdash; a light pencil mark, an erasure, two bubbles on one question, an unreadable roll digit &mdash; and you can tap any bubble to correct it before pressing Save.</p>
+        <p>Against the answer key it then gives you marks under your own marking scheme (including negative marking and fractions like &minus;&#8531;, kept exactly), a <strong>rank list</strong> with shared ranks for ties, <strong>item analysis</strong> for every question (share correct, how often each option was chosen, and a discrimination index that flags a likely key error), and <strong>per-topic</strong> class averages with the students under 40% in each topic.</p>
+
+        <h2>Who it&rsquo;s for</h2>
+        <p>Coaching centres preparing students for entrance exams, review centres preparing graduates for licensure exams, and schools &mdash; anyone running weekly multiple-choice tests on paper who grades them by hand today, sends them to a per-sheet service, or queues at a single dedicated scanner.</p>
+
+        <h2>Printable sheets</h2>
+        <p>Print at <strong>100% / actual size</strong> on A4, not &ldquo;fit to page&rdquo;. Photocopies work as long as the four corner squares stay solid black and the copy is not shrunk. The same files can be shared from inside the app.</p>
+        <ul>
+          <li><a href="sheets/omr-sheet-abcd-20.svg">20 questions, A&ndash;D</a></li>
+          <li><a href="sheets/omr-sheet-abcd-50.svg">50 questions, A&ndash;D</a></li>
+          <li><a href="sheets/omr-sheet-abcd-100.svg">100 questions, A&ndash;D</a></li>
+          <li><a href="sheets/omr-sheet-abcde-50.svg">50 questions, A&ndash;E</a></li>
+        </ul>
+
+        <h2>How it works</h2>
+        <ol class="steps">
+          <li>Create a test and pick the sheet it is printed on.</li>
+          <li>Enter the key &mdash; type it (<code>ABCDA BCDDA&hellip;</code> or <code>1A 2C 3B&hellip;</code>), or fill in a sheet yourself and scan it as the key. <code>(AB)</code> accepts either answer; <code>*</code> drops a question and gives everyone the marks.</li>
+          <li>Set the marking scheme (+4 / &minus;1, +1 / &minus;0.25, +1 / 0, or anything else) and, if you like, topic ranges such as <code>1-20 Physics</code>.</li>
+          <li>Tap <em>Scan a sheet</em> and photograph a filled sheet from above, all four corner squares in view.</li>
+          <li>Check the reading. Highlighted rows show each bubble&rsquo;s fill level; tap to correct. Save.</li>
+          <li>Repeat. The rank list, question analysis and topic analysis update after every sheet. Export them as CSV when you are done.</li>
+        </ol>
+
+        <h2>Worked example</h2>
+        <p>A five-question test marked +4 for correct and &minus;1 for wrong, with question 5 accepting A or B and question 6 dropped:</p>
+      </div>
+      <table class="breakdown">
+        <thead><tr><th>Q</th><th>Key</th><th>Marked</th><th>Outcome</th><th class="num">Marks</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td>A</td><td>A</td><td>correct</td><td class="num">+4</td></tr>
+          <tr><td>2</td><td>B</td><td>C</td><td>wrong</td><td class="num neg">&minus;1</td></tr>
+          <tr><td>3</td><td>C</td><td>&mdash;</td><td>blank</td><td class="num">0</td></tr>
+          <tr><td>4</td><td>D</td><td>A and D</td><td>two bubbles: wrong (or blank, your choice)</td><td class="num neg">&minus;1</td></tr>
+          <tr><td>5</td><td>A or B</td><td>B</td><td>correct</td><td class="num">+4</td></tr>
+          <tr><td>6</td><td>dropped</td><td>&mdash;</td><td>marks to everyone</td><td class="num">+4</td></tr>
+          <tr class="total"><td colspan="4">Total out of 24</td><td class="num">10</td></tr>
+        </tbody>
+      </table>
+      <div class="prose">
+        <p><strong>Discrimination</strong> for a question is the share of the top 27% of the class (by total) who got it right, minus the share of the bottom 27%. A value near zero or below means the question did not separate strong from weak students; when it is negative, or a wrong option is more popular than the keyed one, the app marks the question &ldquo;check key&rdquo; &mdash; usually a typo in the key or an ambiguous question.</p>
+        <p>Marks are stored as whole numbers of 1/300 of a mark, so halves, thirds, quarters and hundredths all add up exactly across a hundred questions and a few hundred students.</p>
+
+        <h2>Build &amp; run</h2>
+        <p>Flutter 3.44 or newer. Connect a phone, or start an emulator, and run:</p>
+<pre><code>git clone https://github.com/sreenivas-sadhu-prabhakara/offline-phone-camera-omr-scanner-grader.git
+cd offline-phone-camera-omr-scanner-grader
+
+flutter pub get
+flutter run                 # on a connected phone or emulator
+
+flutter test                # scanner, grading and analysis rules
+flutter analyze
+
+flutter build apk --release # Android
+flutter build ios --release # iOS, on a Mac with Xcode
+
+dart run tool/make_sheets.dart   # regenerate the printable sheets</code></pre>
+        <p>The scanner&rsquo;s tests draw synthetic photographs of filled sheets &mdash; tilted, keystoned, shadowed, noisy, sideways and upside down &mdash; and read them back through the real pipeline.</p>
+
+        <h2>What it stores</h2>
+        <p>The tests, keys and confirmed answers, in the app&rsquo;s own storage on the phone. Photos are read and then discarded; the app keeps no copy of them.</p>
+        <p>There is no account, no server, no sync and no analytics. The app&rsquo;s Android manifest declares no permissions &mdash; not even internet access: photos come in through the phone&rsquo;s own camera app or gallery, and exports go out only through the share sheet when you choose to send them.</p>
+      </div>
+
+      <h2>Features</h2>
+      <div class="featgrid">
+        <div class="feat"><h3>Any phone camera</h3><p>Perspective-corrected from the four corner squares. Tilted, sideways or upside-down photos read the same.</p></div>
+        <div class="feat"><h3>Shadow-tolerant</h3><p>Each bubble is judged against the paper right next to it, not one global threshold.</p></div>
+        <div class="feat"><h3>Always checked</h3><p>Light marks, erasures, double marks and unreadable roll digits are highlighted. Nothing is saved until you press Save.</p></div>
+        <div class="feat"><h3>Your marking scheme</h3><p>Positive and negative marks, fractions kept exactly, double marks as wrong or blank, either-answer and dropped questions.</p></div>
+        <div class="feat"><h3>Rank list</h3><p>Shared ranks for equal totals, with right / wrong / blank counts per student.</p></div>
+        <div class="feat"><h3>Question analysis</h3><p>Share correct, option counts and discrimination for every question, with a &ldquo;check key&rdquo; flag.</p></div>
+        <div class="feat"><h3>Topic analysis</h3><p>Class average per topic and the students under 40% in each.</p></div>
+        <div class="feat"><h3>CSV export</h3><p>Rank list with every response and per-topic marks, and the question analysis &mdash; for your spreadsheet or records.</p></div>
+      </div>
+
+      <div class="note">
+        <p><strong>What this app does not do.</strong> It reads <strong>only the sheets it prints</strong> &mdash; not another company&rsquo;s OMR sheet, and not a sheet printed shrunk-to-fit. It reads <strong>bubbles, not handwriting</strong>: the written name and roll boxes are for people. It does <strong>not scan continuously</strong> from a live viewfinder; you take one photo per sheet with the phone&rsquo;s camera app.</p>
+        <p>The scanner is a documented set of rules, not a trained model. A crumpled, folded or heavily curled sheet, a corner square covered by a thumb, or a very dim photo can be misread or refused &mdash; which is why every reading is shown for checking. The thresholds for &ldquo;filled&rdquo; and &ldquo;faint&rdquo; are fixed in the code and were tuned on synthetic and rendered test images, not on a large set of real student sheets.</p>
+        <p>There is <strong>no cloud sync and no backup</strong>: results live on one phone, and two teachers cannot scan into the same test from two phones. Export the CSVs to keep a copy. The app never sends results to students or parents. It is a grading aid, not an official examination system, and implements no exam body&rsquo;s rules &mdash; set the marking scheme your exam announces.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>Open MSME · open-source tool for MSMEs in India &amp; the Philippines · MIT</span>
+    <span><a href="https://sreenivas-sadhu-prabhakara.github.io/openmsme/">All tools</a></span>
+  </div>
+</footer>
+
+<script src="assets/ui.js"></script>
+</body>
+</html>

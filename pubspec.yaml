@@ -1,0 +1,26 @@
+name: omr_grader
+description: "Offline phone-camera OMR scanner and grader for coaching centres, review centres and schools. Part of Open MSME."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Each of these does something the app cannot do itself; see the README.
+  image_picker: ^1.2.4       # the phone's own camera app / gallery
+  image: ^4.13.1             # decode JPEG/PNG to pixels, pure Dart
+  shared_preferences: ^2.5.6 # keep tests and results on the phone
+  share_plus: ^13.3.1        # hand CSV exports and printable sheets to the share sheet
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
